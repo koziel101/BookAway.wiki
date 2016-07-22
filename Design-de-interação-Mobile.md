@@ -2,6 +2,8 @@
 BookAway
 ===================
 
+Obs.: Estas telas são telas de protótipo, representando as funcionalidades do aplicativo, e não o aplicativo final em si.
+
 ### Tela 1: Login
 
 ![Tela_Login](https://github.com/koziel101/BookAway/blob/master/Mobile/Prototype/Login.png)
